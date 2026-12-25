@@ -1,0 +1,41 @@
+# ---- 个人文件 / 报告（不开源） ----
+报告/
+*.doc
+*.docx
+~$*
+*.pdf
+
+# ---- Visual Studio 构建产物与用户配置 ----
+.vs/
+x64/
+Win32/
+Debug/
+Release/
+ipch/
+*.user
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+*.recipe
+*.tlog
+*.obj
+*.ilk
+*.pdb
+*.idb
+*.iobj
+*.ipdb
+*.log
+
+# ---- moc 生成物 ----
+fg/fg/generated/
+
+# ---- third_party 只保留 include / lib / COPYING ----
+third_party/mysql-connector-c-6.1.11-winx64/bin/
+third_party/mysql-connector-c-6.1.11-winx64/docs/
+third_party/mysql-connector-c-6.1.11-winx64/README
+
+# ---- 系统杂项 ----
+Thumbs.db
+Desktop.ini
